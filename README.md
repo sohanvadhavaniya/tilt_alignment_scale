@@ -73,4 +73,3 @@ See the `example/` folder for a minimal app demonstrating both orientations and 
 ## License
 
 MIT
-
